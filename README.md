@@ -26,7 +26,7 @@ Pipeline de dados que transforma as métricas diárias da página @cec_informs_ 
 
 ## Status
 
-- [ ] Fase 0: escopo e repositório
+- [x] Fase 0: escopo e repositório
 - [ ] Fase 1: limpeza dos jogos
 - [ ] Fase 2: placares finais
 - [ ] Fase 3: conferência das métricas
