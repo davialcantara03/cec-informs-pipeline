@@ -30,7 +30,7 @@ Pipeline de dados que transforma as métricas diárias da página @cec_informs_ 
 - [x] Fase 1: limpeza dos jogos
 - [x] Fase 2: placares finais
 - [x] Fase 3: conferência das métricas
-- [ ] Fase 4: camada bruta
+- [x] Fase 4: camada bruta
 - [ ] Fase 5: staging e intermediate
 - [ ] Fase 6: marts e testes
 - [ ] Fase 7: documentação e painel
